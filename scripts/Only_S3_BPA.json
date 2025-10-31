@@ -1,0 +1,40 @@
+[{
+    "Name": "Avoid division (use DIVIDE function instead)",
+    "Category": "DAX Expressions",
+    "CustomSeverity": 3,
+    "Description": "Calculated Columns, Measures or Calculated Tables should not use the division symbol in their expressions (/) unless the denominator is a constant value. Instead, it is advised to always use the DIVIDE(<numerator>,<denominator>) function.",
+    "Severity": 3,
+    "Scope": "Measure, CalculatedColumn, CalculatedTable",
+    "Expression": "Tokenize().Any( Type = DIV and Next.Type <> INTEGER_LITERAL and Next.Type <> REAL_LITERAL )",
+    "CompatibilityLevel": 1200,
+    "ID_Original": "DAX_DIVISION_COLUMNS",
+    "ID": 52,
+    "Anchor": "avoid-division-use-divide-function-instead"
+  },
+ {
+    "Name": "[Performance] Check if relationship is many-to-many (N:N)",
+    "Category": "Performance",
+    "CustomSeverity": 3,
+    "Description": "Many-to-many (N:N) relationships can lead to performance issues or incorrect results if not implemented carefully. Evaluate the necessity of such relationships.",
+    "Severity": 3,
+    "Scope": "Relationship",
+    "Expression": "FromCardinality.ToString() = \"Many\" and ToCardinality.ToString() = \"Many\"",
+    "CompatibilityLevel": 1200,
+    "ID_Original": "CHECK_MANY_TO_MANY_RELATIONSHIPS",
+    "ID": 74,
+    "Anchor": "performance-check-if-relationship-is-many-to-many"
+  },
+  {
+    "Name": "[Performance] Check if relationship is bi-directional",
+    "Category": "Performance",
+    "CustomSeverity": 3,
+    "Description": "Bi-directional relationships can introduce ambiguity and performance issues. Use them only when necessary and well understood.",
+    "Severity": 3,
+    "Scope": "Relationship",
+    "Expression": "CrossFilteringBehavior == CrossFilteringBehavior.BothDirections",
+    "CompatibilityLevel": 1200,
+    "ID_Original": "CHECK_BI_DIRECTIONAL_RELATIONSHIPS",
+    "ID": 75,
+    "Anchor": "performance-check-if-relationship-is-bi-directional"
+  }
+]

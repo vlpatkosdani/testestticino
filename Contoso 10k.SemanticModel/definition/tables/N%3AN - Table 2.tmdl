@@ -1,0 +1,21 @@
+table 'N:N - Table 2'
+	lineageTag: 4b8420f3-1440-4d86-bbaf-04512a0c32a8
+
+	column Column1
+		dataType: string
+		lineageTag: e80b4fc0-792a-4b9e-a311-3941771c74a9
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'N:N - Table 2' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WSlSK1YGRSXjJZNxkLAA=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

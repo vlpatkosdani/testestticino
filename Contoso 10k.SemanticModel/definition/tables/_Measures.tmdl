@@ -1,0 +1,28 @@
+table _Measures
+	lineageTag: 2840c05e-602c-4099-8669-9709fdd41d68
+
+	measure 'Rule Violation - Division' =
+			
+			
+			[Sales Amount] / [Total Quantity]
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 05c8cbe5-b36b-46c3-ae2a-79960d183003
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Division not following BP' = [Margin] / [Total Cost]
+		lineageTag: 39efd106-511a-4d63-9a49-e7cd51ee763f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

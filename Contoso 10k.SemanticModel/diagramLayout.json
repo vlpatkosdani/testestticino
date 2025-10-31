@@ -1,0 +1,133 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 6
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 794.8
+          },
+          "nodeIndex": "Customer",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1087.4,
+            "y": 492.3
+          },
+          "nodeIndex": "Date",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 493.9,
+            "y": 992.9
+          },
+          "nodeIndex": "Product",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 432.4,
+            "y": 494.4
+          },
+          "nodeIndex": "Sales",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 655,
+            "y": 0
+          },
+          "nodeIndex": "Store",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1150.6,
+            "y": 103
+          },
+          "nodeIndex": "Currency Exchange",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1434.6,
+            "y": 594.45
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "2840c05e-602c-4099-8669-9709fdd41d68",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1718.6,
+            "y": 594.45
+          },
+          "nodeIndex": "N:N - Table1",
+          "nodeLineageTag": "5445b251-0e2a-4a4f-8084-0c72fc144b92",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2002.6,
+            "y": 594.45
+          },
+          "nodeIndex": "N:N - Table 2",
+          "nodeLineageTag": "4b8420f3-1440-4d86-bbaf-04512a0c32a8",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": true,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
